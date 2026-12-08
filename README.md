@@ -177,6 +177,8 @@ These results are stored in a data file and later used to generate performance g
 
 ## Quick start
 
+To download and compile the project:
+
 ```bash
 git clone https://github.com/PVelascoSantana/cuda-neural-inference.git
 cd cuda-neural-inference
@@ -195,7 +197,7 @@ make clean-results # Remove generated data and graph files
 make clean-all    # Remove executable, data files and graph files
 ```
 
-## Performance results
+## Testing and benchmark
 
 These results were obtained using the following hardware:
 
