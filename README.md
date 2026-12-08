@@ -2,6 +2,8 @@
 
 Compares CPU and GPU inference times for a simple neural network using CUDA. The goal is to study how GPU parallelism can improve the inference phase when processing large datasets.
 
+![C++](https://img.shields.io/badge/C%2B%2B-language-00599C) ![CUDA](https://img.shields.io/badge/CUDA-GPU_computing-76B900) ![Neural Network](https://img.shields.io/badge/Neural_Network-inference-E67E22)
+
 ## Overview
 
 This project implements a simple neural network classifier and compares its inference performance on CPU and GPU.
