@@ -32,14 +32,6 @@ This project also measures and compares:
 
 The results are used to analyze when GPU execution becomes worthwhile and how the cost of memory transfers affects the total execution time.
 
-## Technologies used
-
-* C++
-* CUDA
-* Make
-* Gnuplot
-* Bash scripting
-
 ## How it works
 
 The project is divided into several stages: dataset generation, data normalization, neural network initialization, CPU training, CPU inference, GPU inference and performance measurement.
@@ -183,7 +175,7 @@ The benchmark system compares:
 
 These results are stored in a data file and later used to generate performance graphs.
 
-## Instalation
+## Quick start
 
 ```bash
 git clone https://github.com/PVelascoSantana/cuda-neural-inference.git
@@ -191,7 +183,7 @@ cd cuda-neural-inference
 make
 ```
 
-The makefile includes several useful rules:
+The makefile is configured to do a bunch of things:
 
 ```bash
 make              # Compile the project
@@ -201,14 +193,6 @@ make experiment   # Run benchmarks and generate graphs
 make clean        # Remove the compiled executable
 make clean-results # Remove generated data and graph files
 make clean-all    # Remove executable, data files and graph files
-```
-
-## Examples
-
-The benchmark can be executed with:
-
-```bash
-make experiment
 ```
 
 ## Performance results
@@ -236,7 +220,7 @@ Speedup is calculated as:
 Speedup = CPU time / GPU time
 ```
 
-## Useful links
+## References used
 
 [https://cplusplus.com/reference/random/](https://cplusplus.com/reference/random/)
 
