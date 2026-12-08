@@ -186,8 +186,8 @@ These results are stored in a data file and later used to generate performance g
 ## Instalation
 
 ```bash
-git clone https://github.com/LeviDooku/cuda-neural-inference.git
-cd cuda-neural-inference.git
+git clone https://github.com/PVelascoSantana/cuda-neural-inference.git
+cd cuda-neural-inference
 make
 ```
 
