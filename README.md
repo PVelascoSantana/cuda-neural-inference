@@ -4,7 +4,7 @@ Compares CPU and GPU inference times for a simple neural network using CUDA. The
 
 ![C++](https://img.shields.io/badge/C%2B%2B-language-00599C) ![CUDA](https://img.shields.io/badge/CUDA-GPU_computing-76B900) ![Neural Network](https://img.shields.io/badge/Neural_Network-inference-E67E22)
 
-**Up to 34.16× total inference speedup on 200 million samples** in the reported benchmark.
+![GPU inference speedup](img/speedup.svg)
 
 ## Overview
 
@@ -70,6 +70,8 @@ make clean-all    # Remove executable, data files and graph files
 Benchmark data are saved to `data/results.dat` and plots to `graph/`.
 
 ## Testing and benchmark
+
+![CPU and GPU inference times](img/inference-times.svg)
 
 These results were obtained using the following hardware:
 
